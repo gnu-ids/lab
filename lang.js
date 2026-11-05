@@ -190,6 +190,12 @@
       "School of Industrial and Systems Engineering, Gyeongsang National University (Mar. 2022 - )",
     "경상국립대학교 산업시스템공학부 (2023.03 ~ )":
       "School of Industrial and Systems Engineering, Gyeongsang National University (Mar. 2023 - )",
+    "졸업생": "Alumni",
+    "강 도 원": "Dowon Kang",
+    "강도원": "Dowon Kang",
+    "SK이노베이션": "SK Innovation",
+    "B.S. 경상국립대학교 산업시스템공학부":
+      "B.S., School of Industrial and Systems Engineering, Gyeongsang National University",
 
     /* ── publication.html ── */
     "논문 목록": "Publications",
