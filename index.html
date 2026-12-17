@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.className += " js-reveal";</script>
   <title>Industrial Data Science Lab | Home</title>
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -76,6 +77,10 @@
     .history-text{font-size:0.9rem;color:var(--text);line-height:1.6;}
     .history-text a{color:var(--accent);transition:opacity var(--transition);}
     .history-text a:hover{opacity:0.7;}
+
+    /* ── 소식 항목 스크롤 등장 ── */
+    .js-reveal .history-item{opacity:0;}
+    .js-reveal .history-item.is-visible{animation:fadeUp 0.5s cubic-bezier(0.4,0,0.2,1) both;}
 
 
     /* ── Animations (index 전용: 공용 fadeUp을 덮어씀) ── */
@@ -237,5 +242,39 @@
 </footer>
 
 <script src="lang.js"></script>
+<script>
+/* 연구실 소식 — 스크롤해서 닿으면 항목이 차례로 등장한다.
+   · JS가 안 돌면 <html>에 js-reveal이 안 붙어 항목이 그냥 보인다.
+   · IntersectionObserver가 없는 구형 브라우저도 같은 식으로 되돌린다.
+   · prefers-reduced-motion은 의도적으로 무시한다. 상단 hero 애니메이션도
+     같은 방식이라 사이트 안 동작을 통일하기 위함이다. */
+(function () {
+  var root = document.documentElement;
+  if (!("IntersectionObserver" in window)) {
+    root.className = root.className.replace(/\bjs-reveal\b/, "");
+    return;
+  }
+  var items = document.querySelectorAll(".history-item");
+  if (!items.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    var shown = [];
+    for (var i = 0; i < entries.length; i++) {
+      if (entries[i].isIntersecting) shown.push(entries[i]);
+    }
+    /* 한 번에 여러 개가 들어오면 위에서부터 순서대로 시차를 둔다. */
+    shown.sort(function (a, b) {
+      return a.boundingClientRect.top - b.boundingClientRect.top;
+    });
+    for (var j = 0; j < shown.length; j++) {
+      shown[j].target.style.animationDelay = (j * 0.08).toFixed(2) + "s";
+      shown[j].target.className += " is-visible";
+      io.unobserve(shown[j].target);
+    }
+  }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+
+  for (var k = 0; k < items.length; k++) io.observe(items[k]);
+})();
+</script>
 </body>
 </html>
