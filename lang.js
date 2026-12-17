@@ -93,6 +93,15 @@
      사전 2 — 텍스트 노드 / 속성 단위
      ============================================================ */
   var TEXT = {
+    "진행 과제": "Research Projects",
+    "현재 수행 중인 정부 지원 연구개발 과제입니다.": "Government-funded research projects currently under way.",
+    "한국연구재단": "National Research Foundation of Korea",
+    "한국산업기술진흥원": "Korea Institute for Advancement of Technology",
+    "진행중": "Ongoing",
+    "복합 제약 인식 기반 산업용 로봇 통합 예지보전을 위한 지능형 건전성 예측 및 관리 체계 개발": "Development of an Intelligent Prognostics and Health Management Framework for Integrated Predictive Maintenance of Industrial Robots under Compound Constraint Awareness",
+    "우수연구-핵심연구(기본연구B)": "Excellent Research – Core Research (Basic Research B)",
+    "첨단산업특성화대학원지원(항공방산)": "Advanced Industry Specialized Graduate School Support (Aerospace and Defense)",
+    "교육훈련": "Education and Training",
     /* ── index.html ── */
     "불완전 데이터 기반의 ML/DL 방법론을 연구하고,":
       "We develop ML/DL methods for incomplete data",
