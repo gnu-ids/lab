@@ -49,6 +49,12 @@
      사전 1 — 요소 단위 (innerHTML)
      ============================================================ */
   var HTML = {
+    "🎉 <strong>한국연구재단</strong> 우수연구-핵심연구(기본연구B) 과제 <strong>\"복합 제약 인식 기반 산업용 로봇 통합 예지보전을 위한 지능형 건전성 예측 및 관리 체계 개발\"</strong>에 선정되었습니다. (2026.09~2029.08)":
+      "🎉 Our lab has been selected for the <strong>National Research Foundation of Korea</strong> Excellent Research – Core Research (Basic Research B) project, <strong>\"Development of an Intelligent Prognostics and Health Management Framework for Integrated Predictive Maintenance of Industrial Robots under Compound Constraint Awareness\"</strong>. (Sep 2026 – Aug 2029)",
+
+    "🎉 <strong>한국산업기술진흥원</strong> 교육훈련 사업 <strong>\"첨단산업특성화대학원지원(항공방산)\"</strong> 과제에 선정되었습니다. (2026.09~2027.02)":
+      "🎉 Our lab has been selected for the <strong>Korea Institute for Advancement of Technology</strong> education and training program, <strong>\"Advanced Industry Specialized Graduate School Support (Aerospace &amp; Defense)\"</strong>. (Sep 2026 – Feb 2027)",
+
     "연구실 홈페이지가 개설되었습니다.":
       "The lab website is now online.",
 
