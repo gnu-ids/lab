@@ -49,6 +49,15 @@
      사전 1 — 요소 단위 (innerHTML)
      ============================================================ */
   var HTML = {
+    "🎉 <strong>강도원</strong> 졸업생이 <strong>SK이노베이션</strong>에 최종 합격했습니다.":
+      "🎉 <strong>Dowon Kang</strong>, a graduate of the lab, has received a final offer from <strong>SK Innovation</strong>.",
+
+    "🎉 논문 <strong>\"Level-Aware Residual Mixup for Defect Classification in Material Extrusion with Limited Print Jobs\"</strong>이 <strong>Materials</strong>에 게재되었습니다.":
+      "🎉 Our paper <strong>\"Level-Aware Residual Mixup for Defect Classification in Material Extrusion with Limited Print Jobs\"</strong> has been published in <strong>Materials</strong>.",
+
+    "🎓 <strong>정병훈</strong>, <strong>손한현</strong> 학부연구생이 연구실에 합류했습니다.":
+      "🎓 Undergraduate researchers <strong>Byeonghun Jeong</strong> and <strong>Hanhyeon Son</strong> have joined the lab.",
+
     "🎉 <strong>한국연구재단</strong> 우수연구-핵심연구(기본연구B) 과제 <strong>\"복합 제약 인식 기반 산업용 로봇 통합 예지보전을 위한 지능형 건전성 예측 및 관리 체계 개발\"</strong>에 선정되었습니다. (2026.09~2029.08)":
       "🎉 Our lab has been selected for the <strong>National Research Foundation of Korea</strong> Excellent Research – Core Research (Basic Research B) project, <strong>\"Development of an Intelligent Prognostics and Health Management Framework for Integrated Predictive Maintenance of Industrial Robots under Compound Constraint Awareness\"</strong>. (Sep 2026 – Aug 2029)",
 
